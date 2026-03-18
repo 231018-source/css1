@@ -1,0 +1,14 @@
+.home-page{
+ width: 100%;
+ display: flex;
+ flex-wrap: wrap;
+ gap: 20px;
+
+}
+.part{
+  width:30%;
+ /* margin: auto; */
+}
+img{
+    width:100%;
+}

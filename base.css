@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+HU:wght@100..400&display=swap'); 
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style-type: none;
+}
+p{
+     color: rgb(97, 95, 95);
+     font-family: "Open Sans", sans-serif;
+    font-style: italic;
+
+}
+.text-tr{
+    text-transform: uppercase;
+   
+}
+.text-align{
+    text-align: center;
+
+}
+.margin-top-80{
+   margin-top: 80px;
+
+}
+.margin-top-40{
+   margin-top: 40px;
+
+}
+.margin-left-40{
+  margin-left: 50px;
+
+}
+.margin-top-30{
+   margin-top: 30px;
+
+}
+.margin-top-20{
+   margin-top: 20px;
+
+}
+.margin-top-10{
+   margin-top: 10px;
+
+}
+.margin-bottom-90{
+     margin-bottom: 90px;
+
+}
+.margin-bottom-10{
+   margin-bottom: 10px;
+
+}
+.background-part{
+background-color: rgb(227, 221, 214);
+}
+  
+   
+.color-gr{
+   color: rgb(97, 95, 95);
+}
